@@ -1,0 +1,29 @@
+{
+  "name": "pixi-skia-adapter",
+  "version": "1.0.0",
+  "description": "Render a PIXI.Container into a Skia (CanvasKit) canvas and export it to a vector PDF (vector Graphics, bitmap Sprites).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pixi/canvas-display": "7.2.4",
+    "@pixi/canvas-graphics": "7.2.4",
+    "@pixi/canvas-renderer": "7.2.4",
+    "@pixi/canvas-sprite": "7.2.4",
+    "canvaskit-wasm": "0.39.1",
+    "jspdf": "2.5.1",
+    "pixi.js-legacy": "7.2.4"
+  },
+  "devDependencies": {
+    "typescript": "5.4.5",
+    "vite": "5.2.11"
+  }
+}

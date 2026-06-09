@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixi → Skia Adapter</title>
+    <link rel="stylesheet" href="/src/ui/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar" id="toolbar"></header>
+      <main class="stage">
+        <section class="canvas-card">
+          <h2>PIXI (canvas, forceCanvas)</h2>
+          <div id="pixi-host" class="canvas-host"></div>
+        </section>
+        <section class="canvas-card">
+          <h2>Skia (CanvasKit)</h2>
+          <div id="skia-host" class="canvas-host"></div>
+        </section>
+      </main>
+      <footer class="statusbar" id="statusbar">Initializing…</footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
